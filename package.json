@@ -37,7 +37,7 @@
   "homepage": "https://github.com/videlais/twine-space#readme",
   "dependencies": {
     "@babylonjs/core": "^9.40.0",
-    "@babylonjs/materials": "^9.25.0",
+    "@babylonjs/materials": "^9.40.0",
     "@material/web": "^2.5.0",
     "dompurify": "^3.5.0",
     "html-entities": "^2.6.3",
